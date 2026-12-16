@@ -1,0 +1,33 @@
+{
+  "name": "grannys-revenge-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android and iOS apps for Granny's Revenge (the game itself lives in ../game)",
+  "scripts": {
+    "www": "node build-www.mjs",
+    "sync": "node build-www.mjs && cap sync",
+    "android": "npm run sync && cap open android",
+    "ios": "npm run sync && cap open ios"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/haptics": "^8.0.2",
+    "@capacitor/ios": "^8.7.1",
+    "@capacitor/preferences": "^8.0.1",
+    "@capacitor/share": "^8.0.3",
+    "@capacitor/splash-screen": "^8.0.2",
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/creepster": "^5.3.1",
+    "@fontsource/nosifer": "^5.3.1",
+    "@fontsource/special-elite": "^5.3.1",
+    "peerjs": "^1.5.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1"
+  }
+}
