@@ -1,0 +1,10 @@
+node_modules/
+app/www/
+.DS_Store
+
+# signing keys must never be committed
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
